@@ -18,7 +18,7 @@ def jogar():
     score = 0
     comp = randint(MIN_NUM, MAX_NUM)
 
-    print(comp)  # debug
+    # print(comp)  # debug
 
     print('-' * LARGURA)
     print(
