@@ -24,9 +24,9 @@ python main.py
 ## 📂 Estrutura
 
 - main.py: ponto de entrada
-- src/game.py: lógica do jogo
-- src/settings.py: configurações
-- src/utils.py: funções auxiliares
+- game.py: lógica do jogo
+- settings.py: configurações
+- utils.py: funções auxiliares
 
 ## 💡 Melhorias futuras
 
